@@ -1,4 +1,4 @@
-## Creating
+## Create Component
 
 Create a new component by extending the `WKComponent` class:
 
