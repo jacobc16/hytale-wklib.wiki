@@ -4,21 +4,98 @@
 ## Supported Events
 
 ### Game Events
-| Event Name | Event Data Type | Example |
-| --- | --- | --- |
-| onShutdown | ShutdownEvent | fun onShutdown(event: ShutdownEvent) {} |
-| onTreasureChestOpening | TreasureChestOpeningEvent | fun onTreasureChestOpening(event: TreasureChestOpeningEvent) {} |
+
+#### onShutdown
+
+Type: `ShutdownEvent`
+
+Example:
+
+```kotlin
+fun onShutdown(event: ShutdownEvent) {}
+```
+
+#### onTreasureChestOpening
+
+Type: `TreasureChestOpeningEvent`
+
+Example:
+
+```kotlin
+fun onTreasureChestOpening(event: TreasureChestOpeningEvent) {}
+```
 
 ### Player Events
-| Event Name | Event Data Type | Example |
-| --- | --- | --- |
-| onPlayerReady | WKPlayerReadyEvent | fun onPlayerReady(event: WKPlayerReadyEvent) {} |
-| onPlayerConnect | PlayerConnectEvent | fun onPlayerConnect(event: PlayerConnectEvent) {} |
-| onPlayerDisconnect | PlayerDisconnectEvent | fun onPlayerDisconnect(event: PlayerDisconnectEvent) {} |
-| onPlayerSetupConnect | PlayerSetupConnectEvent | fun onPlayerSetupConnect(event: PlayerSetupConnectEvent) {} |
-| onPlayerSetupDisconnect | PlayerSetupDisconnectEvent | fun onPlayerSetupDisconnect(event: PlayerSetupDisconnectEvent) {} |
-| onPlayerAddedToWorld | AddPlayerToWorldEvent | fun onPlayerAddedToWorld(event: AddPlayerToWorldEvent) {} |
-| onPlayerDrainFromWorld | DrainPlayerFromWorldEvent | fun onPlayerDrainFromWorld(event: DrainPlayerFromWorldEvent) {} |
+
+#### onPlayerReady
+
+Type: `WKPlayerReadyEvent`
+
+Example:
+
+```kotlin
+fun onPlayerReady(event: WKPlayerReadyEvent) {}
+```
+
+#### onPlayerConnect
+
+Type: `PlayerConnectEvent`
+
+Example:
+
+```kotlin
+fun onPlayerConnect(event: PlayerConnectEvent) {}
+```
+
+#### onPlayerDisconnect
+
+Type: `PlayerDisconnectEvent`
+
+Example:
+
+```kotlin
+fun onPlayerDisconnect(event: PlayerDisconnectEvent) {}
+```
+
+#### onPlayerSetupConnect
+
+Type: `PlayerSetupConnectEvent`
+
+Example:
+
+```kotlin
+fun onPlayerSetupConnect(event: PlayerSetupConnectEvent) {}
+```
+
+#### onPlayerSetupDisconnect
+
+Type: `PlayerSetupDisconnectEvent`
+
+Example:
+
+```kotlin
+fun onPlayerSetupDisconnect(event: PlayerSetupDisconnectEvent) {}
+```
+
+#### onPlayerAddedToWorld
+
+Type: `AddPlayerToWorldEvent`
+
+Example:
+
+```kotlin
+fun onPlayerAddedToWorld(event: AddPlayerToWorldEvent) {}
+```
+
+#### onPlayerDrainFromWorld
+
+Type: `DrainPlayerFromWorldEvent`
+
+Example:
+
+```kotlin
+fun onPlayerDrainFromWorld(event: DrainPlayerFromWorldEvent) {}
+```
 
 ## Registering events
 
