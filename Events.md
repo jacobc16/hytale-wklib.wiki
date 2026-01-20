@@ -1,5 +1,3 @@
-# Events
-
 > [!NOTE]  
 > Events should be static methods.
 
