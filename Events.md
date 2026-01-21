@@ -57,6 +57,17 @@ Example:
 fun onPlayerDisconnect(event: PlayerDisconnectEvent) {}
 ```
 
+
+#### onPlayerChat
+
+Type: `WKPlayerChatEvent`
+
+Example:
+
+```kotlin
+fun onPlayerChat(event: WKPlayerChatEvent) {}
+```
+
 #### onPlayerSetupConnect
 
 Type: `PlayerSetupConnectEvent`
