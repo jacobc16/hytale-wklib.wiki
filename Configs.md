@@ -77,6 +77,7 @@ override fun setup() {
 	// This will get the config if it exists or create a new one and return it, you can then do .get on the config to get its data
 	val config = getOrCreateConfig(example.id, example)
 }
+```
 
 ### Upgrading
 
