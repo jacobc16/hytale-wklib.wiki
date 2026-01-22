@@ -50,12 +50,16 @@ override fun setup() {
 
 You can create and load configs outside of plugins by doing the following:
 
+
+> [!IMPORTANT]  
+> Make sure you use var so the configs can be upgraded internally
+
 ### Config Example
 ```kotlin
 class ExampleConfig(
-	val id: String,
-	val name: String,
-) {
+	var id: String,
+	var name: String,
+):WKConfig() {
 	// Requires a default constructor
 	constructor() : this("","")
 }
@@ -73,3 +77,33 @@ override fun setup() {
 	// This will get the config if it exists or create a new one and return it, you can then do .get on the config to get its data
 	val config = getOrCreateConfig(example.id, example)
 }
+
+### Upgrading
+
+If you change the structure of the config you can do the following to upgrade it:
+
+```kotlin
+class ExampleConfig(
+	var id: String,
+	var name: String,
+	val missingInt: Int
+	// Increase the config version when making changes, default is 1
+):WKConfig(2) {
+	// Requires a default constructor
+	constructor() : this("","", 0)
+	
+	override fun upgradeConfig(oldVersion: Int): List<ConfigChange> {
+		// Check the old version and return a list of changes made since then
+		when (oldVersion) {
+			1 -> {
+				return listOf(
+					// This will add a new field called missingInt to the config when its loaded and will set the value to the value specified when you create the config
+					ConfigChange("missingInt", ConfigChangeType.ADDED)
+				)
+			}
+		}
+
+		return emptyList()
+	}
+}
+```
