@@ -45,3 +45,31 @@ override fun setup() {
 	LOGGER.info("Loaded Config - Example Setting: ${config.exampleSetting}, Integer Setting: ${config.integerSetting}, Boolean Setting: ${config.booleanSetting}")
 }
 ```
+
+## Creating and Loading Configs Outside of Plugin
+
+You can create and load configs outside of plugins by doing the following:
+
+### Config Example
+```kotlin
+class ExampleConfig(
+	val id: String,
+	val name: String,
+) {
+	// Requires a default constructor
+	constructor() : this("","")
+}
+```
+
+### Creating/Loading
+
+In your main plugin class you can do the following or make it a static class and call elsewhere:
+
+```kotlin
+override fun setup() {
+	// Create new config with default data you want to save
+	val example = ExampleConfig("example", "Something Cool")
+
+	// This will get the config if it exists or create a new one and return it, you can then do .get on the config to get its data
+	val config = getOrCreateConfig(example.id, example)
+}
