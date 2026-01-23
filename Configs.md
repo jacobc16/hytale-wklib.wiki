@@ -1,3 +1,22 @@
+## Supported Types
+- `UUID` — field: `var id: UUID` — example value: `UUID.fromString("123e4567-e89b-12d3-a456-426614174000")` (serialized as string)
+- `String` — field: `var name: String` — example value: `"example"`
+- `Int` — field: `var count: Int` — example value: `42`
+- `Double` — field: `var ratio: Double` — example value: `3.14`
+- `Float` — field: `var speed: Float` — example value: `1.5f`
+- `Long` — field: `var timestamp: Long` — example value: `1620000000000L`
+- `Boolean` — field: `var enabled: Boolean` — example value: `true`
+- `Map<String, V>` — field: `var attributes: HashMap<String, Int>` — example value: `hashMapOf("hp" to 100, "mp" to 50)`  
+- `CLASS` (custom POJO/config) — field: `var settings: MyConfig` — example value: `MyConfig()` (serialized using `buildConfigCodec`)
+- `WKBaseComponent` (component) — field: `var component: MyComponent` — example value: `MyComponent()` (serialized using `buildComponentCodec`)
+
+> [!IMPORTANT]  
+> Map keys must be `String`. Map values may be simple types or custom classes.
+
+
+> [!NOTE]  
+> Collections such as lists, arrays, and set are not supported currently
+
 ## Create Config
 
 You can create the config how every you like, here is an example:
