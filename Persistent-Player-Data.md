@@ -1,27 +1,16 @@
+## Supported types
+The supported types are the same as [here](https://github.com/jacobc16/hytale-wklib/wiki/Configs#supported-types).
+
 ## Create Component and Events
 
 ```kotlin
-class SubItem(
-	var name: String? = null,
-	var value: Int = 0
-)
-
-class NestedItem(
-	var description: String? = null,
-	var subItem: SubItem? = null
-)
 
 // Component to hold custom player data
 class MyPlayerData(
 	var customField: String? = null,
-	var item: SubItem? = null,
-	var nestedItem: NestedItem? = null,
-	var mapInts: Map<String, Int> = hashMapOf(),
-	var mapStrings: Map<String, String> = hashMapOf(),
-	var mapItems: Map<String, SubItem> = hashMapOf()
 ) : WKComponent<MyPlayerData>("MyPlayerData") {
 	override fun clone(): WKComponent<MyPlayerData> {
-		return MyPlayerData(customField, item, nestedItem, mapInts.toMap(), mapStrings.toMap(), mapItems.toMap())
+		return MyPlayerData(customField)
 	}
 
 	override fun buildCodec(
