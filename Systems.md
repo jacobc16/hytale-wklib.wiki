@@ -1,5 +1,12 @@
 ## Create EntityTickingSystem
 
+### Supported Types
+* WKEntityTickingSystem
+* WKGlobalEntityTickingSystem
+* WKDelayedEntitySystem
+* WKGlobalDelayedEntitySystem
+* WKRefChangeSystem
+
 Create a new system by extending the `WKEntityTickingSystem` class:
 
 ```kotlin
@@ -33,6 +40,13 @@ override fun setup() {
 ```
 
 ## Create BlockEntityTickingSystem
+
+### Supported Types
+* WKBlockEntityTickingSystem
+* WKBlockGlobalEntityTickingSystem
+* WKBlockDelayedEntitySystem
+* WKBlockGlobalDelayedEntitySystem
+* WKBlockRefChangeSystem
 
 Create a new block system by extending the `WKBlockEntityTickingSystem` class:
 
