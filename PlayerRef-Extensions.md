@@ -23,3 +23,6 @@ Uses the [TextFormat](https://github.com/jacobc16/hytale-wklib/wiki/Text-Formatt
 
 ## sendFormattedNotification(primaryMessage: String, secondaryMessage: String)
 Uses the [TextFormat](https://github.com/jacobc16/hytale-wklib/wiki/Text-Formatting) class to send a notification with a primary and secondary formatted message
+
+## getStats()
+Returns the player's stat map for things like health, stamina, mana
