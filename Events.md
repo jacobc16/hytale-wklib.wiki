@@ -12,7 +12,7 @@ Type: `ShutdownEvent`
 Example:
 
 ```kotlin
-fun onShutdown(event: ShutdownEvent) {}
+fun onShutdown(event: ShutdownEvent?) {}
 ```
 
 #### onTreasureChestOpening
