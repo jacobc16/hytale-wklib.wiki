@@ -12,3 +12,6 @@ Adds a component to the store if its missing and gets the component
 
 ## getComponent(componentType: ComponentType<EntityStore, T>)
 Gets the component from the store
+
+##getComponent(componentId: String)
+Gets the component by id when registered with Components.register
